@@ -1,0 +1,122 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="5671CEE9-5EAD-E9E5-C0C8-2BAAA8B39731" schemaObject="FA36ADB6-B9CB-19ED-7FB0-FF3E4A267B2C" name="PESANAN">
+<sourceConnName>Manajemen_Database_CS</sourceConnName>
+<sourceObjSchema>C##MDCS</sourceObjSchema>
+<sourceObjName>PESANAN</sourceObjName>
+<createdBy>user</createdBy>
+<createdTime>2026-05-12 00:43:54 UTC</createdTime>
+<ownerDesignName>UAS</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="ID_PESANAN" id="BD00C226-0BB9-A78A-B0BD-E55CE26305D3">
+<sourceConnName>Manajemen_Database_CS</sourceConnName>
+<sourceObjSchema>PESANAN</sourceObjSchema>
+<sourceObjName>ID_PESANAN</sourceObjName>
+<createdBy>user</createdBy>
+<createdTime>2026-05-12 00:43:55 UTC</createdTime>
+<ownerDesignName>UAS</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementColumn>true</autoIncrementColumn>
+<identityColumn>true</identityColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<autoIncrementDisableCache>false</autoIncrementDisableCache>
+<autoIncrementCache>20</autoIncrementCache>
+<autoIncrementOrder>false</autoIncrementOrder>
+</Column>
+<Column name="NOMOR_MEJA" id="AAED6396-1722-215B-E568-DB36AE3CF832">
+<sourceConnName>Manajemen_Database_CS</sourceConnName>
+<sourceObjSchema>PESANAN</sourceObjSchema>
+<sourceObjName>NOMOR_MEJA</sourceObjName>
+<createdBy>user</createdBy>
+<createdTime>2026-05-12 00:43:55 UTC</createdTime>
+<ownerDesignName>UAS</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="TANGGAL_JAM" id="CBDD3137-029D-3C79-001A-0F778521C9B0">
+<sourceConnName>Manajemen_Database_CS</sourceConnName>
+<sourceObjSchema>PESANAN</sourceObjSchema>
+<sourceObjName>TANGGAL_JAM</sourceObjName>
+<createdBy>user</createdBy>
+<createdTime>2026-05-12 00:43:55 UTC</createdTime>
+<ownerDesignName>UAS</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT015</logicalDatatype>
+<dataTypePrecision>6</dataTypePrecision>
+<defaultValue>CURRENT_TIMESTAMP</defaultValue>
+<ownDataTypeParameters>,6,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="TIPE_PESANAN" id="89C5DA45-DE9D-DF4B-9172-65ECC6E6B829">
+<sourceConnName>Manajemen_Database_CS</sourceConnName>
+<sourceObjSchema>PESANAN</sourceObjSchema>
+<sourceObjName>TIPE_PESANAN</sourceObjName>
+<createdBy>user</createdBy>
+<createdTime>2026-05-12 00:43:55 UTC</createdTime>
+<ownerDesignName>UAS</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10 BYTE</dataTypeSize>
+<ownDataTypeParameters>10 BYTE,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="TOTAL_HARGA" id="A7552AEA-0C50-8F4F-04AF-613625AF0DF8">
+<sourceConnName>Manajemen_Database_CS</sourceConnName>
+<sourceObjSchema>PESANAN</sourceObjSchema>
+<sourceObjName>TOTAL_HARGA</sourceObjName>
+<createdBy>user</createdBy>
+<createdTime>2026-05-12 00:43:55 UTC</createdTime>
+<ownerDesignName>UAS</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="STATUS_PESANAN" id="D3C4B883-DE74-847B-E7A1-076ABAA5D02C">
+<sourceConnName>Manajemen_Database_CS</sourceConnName>
+<sourceObjSchema>PESANAN</sourceObjSchema>
+<sourceObjName>STATUS_PESANAN</sourceObjName>
+<createdBy>user</createdBy>
+<createdTime>2026-05-12 00:43:55 UTC</createdTime>
+<ownerDesignName>UAS</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10 BYTE</dataTypeSize>
+<ownDataTypeParameters>10 BYTE,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="F001946C-FC62-CD69-F5A4-73124CC3E41F" schemaObject="FA36ADB6-B9CB-19ED-7FB0-FF3E4A267B2C" name="PESANAN_PK">
+<sourceConnName>Manajemen_Database_CS</sourceConnName>
+<sourceObjSchema>C##MDCS</sourceObjSchema>
+<sourceObjName>SYS_C0013214</sourceObjName>
+<createdBy>user</createdBy>
+<createdTime>2026-05-12 00:43:56 UTC</createdTime>
+<ownerDesignName>UAS</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="BD00C226-0BB9-A78A-B0BD-E55CE26305D3"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

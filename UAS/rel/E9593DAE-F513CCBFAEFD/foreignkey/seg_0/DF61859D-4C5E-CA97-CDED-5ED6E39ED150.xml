@@ -1,0 +1,19 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="DF61859D-4C5E-CA97-CDED-5ED6E39ED150" containerWithKeyObject="EAD6A80B-F12E-9E15-DFCC-8E8BCD9A95F0" localFKIndex="29C38F7B-2F57-26EE-E6AE-5DBA651AF43B" name="FK_MENU">
+<sourceConnName>Manajemen_Database_CS</sourceConnName>
+<sourceObjSchema>C##MDCS</sourceObjSchema>
+<sourceObjName>FK_MENU</sourceObjName>
+<createdBy>user</createdBy>
+<createdTime>2026-05-12 00:44:00 UTC</createdTime>
+<ownerDesignName>UAS</ownerDesignName>
+<referredTableLongName>C##MDCS.MENU</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>8DD0F2DF-8A48-6D14-8AB8-2652179E6D9A</referredTableID>
+<keyObject>047E1915-6DD1-7020-F7C7-5F5DA13A6051</keyObject>
+<referredKeyID>047E1915-6DD1-7020-F7C7-5F5DA13A6051</referredKeyID>
+<mandatory>false</mandatory>
+<refColNames>ID_MENU</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

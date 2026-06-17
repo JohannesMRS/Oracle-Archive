@@ -1,0 +1,146 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="5B37FF50-5E27-FBBA-E894-BFAC02C89513" schemaObject="FA36ADB6-B9CB-19ED-7FB0-FF3E4A267B2C" name="PEMBAYARAN">
+<sourceConnName>Manajemen_Database_CS</sourceConnName>
+<sourceObjSchema>C##MDCS</sourceObjSchema>
+<sourceObjName>PEMBAYARAN</sourceObjName>
+<createdBy>user</createdBy>
+<createdTime>2026-05-12 00:43:54 UTC</createdTime>
+<ownerDesignName>UAS</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="ID_PESANAN" id="FBE65F4F-EA4B-40FF-AE2E-CE3DF84FEADB">
+<sourceConnName>Manajemen_Database_CS</sourceConnName>
+<sourceObjSchema>PEMBAYARAN</sourceObjSchema>
+<sourceObjName>ID_PESANAN</sourceObjName>
+<createdBy>user</createdBy>
+<createdTime>2026-05-12 00:43:55 UTC</createdTime>
+<ownerDesignName>UAS</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="E9DC0786-6083-2B2F-C482-17204C5294E4" referredColumn="BD00C226-0BB9-A78A-B0BD-E55CE26305D3"/>
+</associations>
+</Column>
+<Column name="METODE_BAYAR" id="B26BBB57-EB09-C961-ECCD-7C06F53F9A4D">
+<sourceConnName>Manajemen_Database_CS</sourceConnName>
+<sourceObjSchema>PEMBAYARAN</sourceObjSchema>
+<sourceObjName>METODE_BAYAR</sourceObjName>
+<createdBy>user</createdBy>
+<createdTime>2026-05-12 00:43:55 UTC</createdTime>
+<ownerDesignName>UAS</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10 BYTE</dataTypeSize>
+<ownDataTypeParameters>10 BYTE,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="JUMLAH_BAYAR" id="E7100EE4-B4BC-A1FE-A0AF-CC9990ED9553">
+<sourceConnName>Manajemen_Database_CS</sourceConnName>
+<sourceObjSchema>PEMBAYARAN</sourceObjSchema>
+<sourceObjName>JUMLAH_BAYAR</sourceObjName>
+<createdBy>user</createdBy>
+<createdTime>2026-05-12 00:43:55 UTC</createdTime>
+<ownerDesignName>UAS</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="KEMBALIAN" id="A652CFDA-1AEF-5593-73A1-922CB54F07C8">
+<sourceConnName>Manajemen_Database_CS</sourceConnName>
+<sourceObjSchema>PEMBAYARAN</sourceObjSchema>
+<sourceObjName>KEMBALIAN</sourceObjName>
+<createdBy>user</createdBy>
+<createdTime>2026-05-12 00:43:55 UTC</createdTime>
+<ownerDesignName>UAS</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="WAKTU_BAYAR" id="9CE4F468-52AE-611E-A748-5046FD700F07">
+<sourceConnName>Manajemen_Database_CS</sourceConnName>
+<sourceObjSchema>PEMBAYARAN</sourceObjSchema>
+<sourceObjName>WAKTU_BAYAR</sourceObjName>
+<createdBy>user</createdBy>
+<createdTime>2026-05-12 00:43:55 UTC</createdTime>
+<ownerDesignName>UAS</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT015</logicalDatatype>
+<dataTypePrecision>6</dataTypePrecision>
+<ownDataTypeParameters>,6,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="ID_PEMBAYARAN" id="509AF4A6-3FF9-BEE6-CD6B-437472BF9772">
+<sourceConnName>Manajemen_Database_CS</sourceConnName>
+<sourceObjSchema>PEMBAYARAN</sourceObjSchema>
+<sourceObjName>ID_PEMBAYARAN</sourceObjName>
+<createdBy>user</createdBy>
+<createdTime>2026-05-12 00:43:55 UTC</createdTime>
+<ownerDesignName>UAS</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementColumn>true</autoIncrementColumn>
+<identityColumn>true</identityColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<autoIncrementDisableCache>false</autoIncrementDisableCache>
+<autoIncrementCache>20</autoIncrementCache>
+<autoIncrementOrder>false</autoIncrementOrder>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="09A7F143-5FFB-294A-02BE-DDB82424CAAC" schemaObject="FA36ADB6-B9CB-19ED-7FB0-FF3E4A267B2C" name="PEMBAYARAN_PK">
+<sourceConnName>Manajemen_Database_CS</sourceConnName>
+<sourceObjSchema>C##MDCS</sourceObjSchema>
+<sourceObjName>SYS_C0013223</sourceObjName>
+<createdBy>user</createdBy>
+<createdTime>2026-05-12 00:43:56 UTC</createdTime>
+<ownerDesignName>UAS</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="509AF4A6-3FF9-BEE6-CD6B-437472BF9772"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="09BBCAC3-2F6E-E6E7-8DB9-14F3E71CAD69" schemaObject="FA36ADB6-B9CB-19ED-7FB0-FF3E4A267B2C" name="PEMBAYARAN_ID_PESANAN_UN">
+<sourceConnName>Manajemen_Database_CS</sourceConnName>
+<sourceObjSchema>C##MDCS</sourceObjSchema>
+<sourceObjName>SYS_C0013219</sourceObjName>
+<createdBy>user</createdBy>
+<createdTime>2026-05-12 00:43:56 UTC</createdTime>
+<ownerDesignName>UAS</ownerDesignName>
+<indexState>Unique Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="FBE65F4F-EA4B-40FF-AE2E-CE3DF84FEADB"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="1B7B8C52-0C51-D0C9-AA99-B2F0A93CDE51" name="FK_PESANAN2">
+<createdBy>user</createdBy>
+<createdTime>2026-05-12 00:44:00 UTC</createdTime>
+<ownerDesignName>UAS</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="FBE65F4F-EA4B-40FF-AE2E-CE3DF84FEADB"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

@@ -1,0 +1,59 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="F863DFE9-043E-AB47-2C90-87B57F1F0B3B" name="MEMBER">
+<createdBy>user</createdBy>
+<createdTime>2026-04-14 04:02:40 UTC</createdTime>
+<ownerDesignName>pertemuan10</ownerDesignName>
+<engineerTo>
+<item key="F757EB55-244B-4F31-A1B3-9E850652867D" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="MEMBER_ID" id="B8365A19-FC58-E47A-0DCF-1AA950C1D5CB">
+<createdBy>user</createdBy>
+<createdTime>2026-04-14 04:02:50 UTC</createdTime>
+<ownerDesignName>pertemuan10</ownerDesignName>
+<engineerTo>
+<item key="F757EB55-244B-4F31-A1B3-9E850652867D" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="NAME" id="FD3317A7-0DC2-89CA-0BC4-E71E84B5AE0F">
+<createdBy>user</createdBy>
+<createdTime>2026-04-14 04:03:02 UTC</createdTime>
+<ownerDesignName>pertemuan10</ownerDesignName>
+<engineerTo>
+<item key="F757EB55-244B-4F31-A1B3-9E850652867D" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="97EF273A-CF82-2AB8-E345-17DDA93A7D86" name="Member PK">
+<createdBy>user</createdBy>
+<createdTime>2026-04-14 04:02:58 UTC</createdTime>
+<ownerDesignName>pertemuan10</ownerDesignName>
+<engineerTo>
+<item key="F757EB55-244B-4F31-A1B3-9E850652867D" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>B8365A19-FC58-E47A-0DCF-1AA950C1D5CB</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

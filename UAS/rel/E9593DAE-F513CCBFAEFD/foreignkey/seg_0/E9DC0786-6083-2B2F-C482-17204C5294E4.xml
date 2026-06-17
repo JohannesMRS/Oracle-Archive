@@ -1,0 +1,19 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="E9DC0786-6083-2B2F-C482-17204C5294E4" containerWithKeyObject="5B37FF50-5E27-FBBA-E894-BFAC02C89513" localFKIndex="1B7B8C52-0C51-D0C9-AA99-B2F0A93CDE51" name="FK_PESANAN2">
+<sourceConnName>Manajemen_Database_CS</sourceConnName>
+<sourceObjSchema>C##MDCS</sourceObjSchema>
+<sourceObjName>FK_PESANAN2</sourceObjName>
+<createdBy>user</createdBy>
+<createdTime>2026-05-12 00:44:00 UTC</createdTime>
+<ownerDesignName>UAS</ownerDesignName>
+<referredTableLongName>C##MDCS.PESANAN</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>5671CEE9-5EAD-E9E5-C0C8-2BAAA8B39731</referredTableID>
+<keyObject>F001946C-FC62-CD69-F5A4-73124CC3E41F</keyObject>
+<referredKeyID>F001946C-FC62-CD69-F5A4-73124CC3E41F</referredKeyID>
+<mandatory>false</mandatory>
+<refColNames>ID_PESANAN</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

@@ -1,0 +1,19 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="AUTHOR KE BOOK AUTHOR" directorySegmentName="seg_0" id="B0B37E33-113A-B370-806D-07F128FE508B">
+<createdBy>user</createdBy>
+<createdTime>2026-04-14 05:23:25 UTC</createdTime>
+<ownerDesignName>pertemuan10</ownerDesignName>
+<engineerTo>
+<item key="F757EB55-244B-4F31-A1B3-9E850652867D" value="true"/>
+</engineerTo>
+<sourcePk>1ED8E291-2AF5-78A9-799A-1FB9AA95BE2B</sourcePk>
+<identifying>true</identifying>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>49504B02-40B2-5A15-3252-1F0FB765BD4F</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>E522AEE3-C230-043A-5BFC-3DA981C1BE84</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

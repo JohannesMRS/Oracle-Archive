@@ -1,0 +1,115 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="1FC65C27-00CF-C02C-1653-B288C3B7E000" name="BOOK">
+<createdBy>user</createdBy>
+<createdTime>2026-04-14 02:38:03 UTC</createdTime>
+<ownerDesignName>pertemuan10</ownerDesignName>
+<engineerTo>
+<item key="F757EB55-244B-4F31-A1B3-9E850652867D" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="BOOK_ID" id="C6EC8803-FCCB-B7BB-D109-A278EC1EA02C">
+<createdBy>user</createdBy>
+<createdTime>2026-04-14 03:35:24 UTC</createdTime>
+<ownerDesignName>pertemuan10</ownerDesignName>
+<engineerTo>
+<item key="F757EB55-244B-4F31-A1B3-9E850652867D" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>12</dataTypeSize>
+<ownDataTypeParameters>12,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="AUTHOR_ID" id="9241F93A-65EE-4E35-CFB3-AD9AC611C0F6">
+<createdBy>user</createdBy>
+<createdTime>2026-04-14 03:03:31 UTC</createdTime>
+<ownerDesignName>pertemuan10</ownerDesignName>
+<engineerTo>
+<item key="F757EB55-244B-4F31-A1B3-9E850652867D" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>12</dataTypeSize>
+<ownDataTypeParameters>12,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="TITLE" id="56D9427D-4B0C-9AEF-81FC-A7851C257850">
+<createdBy>user</createdBy>
+<createdTime>2026-04-14 03:38:41 UTC</createdTime>
+<ownerDesignName>pertemuan10</ownerDesignName>
+<engineerTo>
+<item key="F757EB55-244B-4F31-A1B3-9E850652867D" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100</dataTypeSize>
+<ownDataTypeParameters>100,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="PUBLISHER_ID" id="C575DB8E-FB91-AF58-3073-D0D138584511">
+<createdBy>user</createdBy>
+<createdTime>2026-04-14 03:39:36 UTC</createdTime>
+<ownerDesignName>pertemuan10</ownerDesignName>
+<engineerTo>
+<item key="F757EB55-244B-4F31-A1B3-9E850652867D" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>12</dataTypeSize>
+<ownDataTypeParameters>12,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="ATTRIBUTE_ID" id="F7A7DB4F-A95A-3CB4-E871-E4BC631B4DA7">
+<createdBy>user</createdBy>
+<createdTime>2026-04-14 04:12:49 UTC</createdTime>
+<generatorID>43FACA3A-9224-09A0-EF3F-D6231DBCEEBF</generatorID>
+<ownerDesignName>pertemuan10</ownerDesignName>
+<engineerTo>
+<item key="F757EB55-244B-4F31-A1B3-9E850652867D" value="true"/>
+</engineerTo>
+<referedAttribute>3F53E41D-5FE5-9740-3DBF-264ABF53D0AB</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>12</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="4BD9B7D3-B846-D06A-E134-DB8ABFB3F4D9" name="BOOK PK">
+<createdBy>user</createdBy>
+<createdTime>2026-04-14 03:19:39 UTC</createdTime>
+<ownerDesignName>pertemuan10</ownerDesignName>
+<engineerTo>
+<item key="F757EB55-244B-4F31-A1B3-9E850652867D" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>C6EC8803-FCCB-B7BB-D109-A278EC1EA02C</attributeRef>
+</usedAttributes>
+</identifier>
+<identifier id="5E2BDD85-20B1-4A62-23BE-8526BB03063D" name="Book Title UK">
+<createdBy>user</createdBy>
+<createdTime>2026-04-14 03:44:58 UTC</createdTime>
+<ownerDesignName>pertemuan10</ownerDesignName>
+<engineerTo>
+<item key="F757EB55-244B-4F31-A1B3-9E850652867D" value="true"/>
+</engineerTo>
+<newElementsIDs>56D9427D-4B0C-9AEF-81FC-A7851C257850</newElementsIDs>
+<usedAttributes>
+<attributeRef>56D9427D-4B0C-9AEF-81FC-A7851C257850</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

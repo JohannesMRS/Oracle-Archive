@@ -1,0 +1,6 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<SchemaObject class="oracle.dbtools.crest.model.design.relational.SchemaObject" name="C##MDCS" directorySegmentName="seg_0" id="FA36ADB6-B9CB-19ED-7FB0-FF3E4A267B2C">
+<createdBy>user</createdBy>
+<createdTime>2026-05-12 00:43:53 UTC</createdTime>
+<ownerDesignName>UAS</ownerDesignName>
+</SchemaObject>

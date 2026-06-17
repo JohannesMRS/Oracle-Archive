@@ -1,0 +1,41 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TableProxyOraclev20c class="oracle.dbtools.crest.model.design.storage.oracle.v20c.TableProxyOraclev20c" name="KATEGORI" directorySegmentName="seg_0" id="B97FE209-CB8D-91E0-407B-81743317C13F">
+<createdBy>user</createdBy>
+<createdTime>2026-05-12 00:43:54 UTC</createdTime>
+<ownerDesignName>UAS</ownerDesignName>
+<schemaObject>FA36ADB6-B9CB-19ED-7FB0-FF3E4A267B2C</schemaObject>
+<logging>YES</logging>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<segment>AF8C7E8D-01A2-73A0-C9F7-99654252BE48</segment>
+<tableSpace>CCBC99D3-6D6C-402F-3533-9A4C7232C404</tableSpace>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+<inMemory>NO</inMemory>
+<columnProxies itemClass="oracle.dbtools.crest.model.design.storage.oracle.v12c.ColumnProxyOraclev12c">
+<ColumnProxy name="NAMA_KATEGORI" id="385993D6-8703-0348-F403-C435DC6FE65E">
+<createdBy>user</createdBy>
+<createdTime>2026-05-12 00:43:55 UTC</createdTime>
+<ownerDesignName>UAS</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="ID_KATEGORI" id="8CD77C08-E187-5B03-6353-C5C48ADE4AA9">
+<createdBy>user</createdBy>
+<createdTime>2026-05-12 00:43:55 UTC</createdTime>
+<ownerDesignName>UAS</ownerDesignName>
+<autoIncrementDDL>IDENTITY_CLAUSE</autoIncrementDDL>
+</ColumnProxy>
+</columnProxies>
+<primaryKeys>
+<PrimaryKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PKProxyOraclev10g" name="KATEGORI_PK" id="69F374D0-0D12-2992-C6AF-5D0A1E7AE89F">
+<createdBy>user</createdBy>
+<createdTime>2026-05-12 00:43:57 UTC</createdTime>
+<ownerDesignName>UAS</ownerDesignName>
+<schemaObject>FA36ADB6-B9CB-19ED-7FB0-FF3E4A267B2C</schemaObject>
+<segment>AFC2C1A0-0583-3F7B-6A8B-F0B1AFB7ADCF</segment>
+<tableSpace>CCBC99D3-6D6C-402F-3533-9A4C7232C404</tableSpace>
+<indexSegment>AFC2C1A0-0583-3F7B-6A8B-F0B1AFB7ADCF</indexSegment>
+<indexSort>SORTED</indexSort>
+<usingIndex>BY INDEX NAME</usingIndex>
+</PrimaryKey>
+</primaryKeys>
+</TableProxyOraclev20c>

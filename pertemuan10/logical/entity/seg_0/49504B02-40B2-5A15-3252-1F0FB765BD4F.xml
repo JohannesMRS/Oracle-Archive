@@ -1,0 +1,57 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="49504B02-40B2-5A15-3252-1F0FB765BD4F" name="AUTHOR">
+<createdBy>user</createdBy>
+<createdTime>2026-04-14 04:03:57 UTC</createdTime>
+<ownerDesignName>pertemuan10</ownerDesignName>
+<engineerTo>
+<item key="F757EB55-244B-4F31-A1B3-9E850652867D" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="AUTHOR_ID" id="56D7BF74-3AB2-4B0F-0620-CD61546EF0B5">
+<createdBy>user</createdBy>
+<createdTime>2026-04-14 04:04:03 UTC</createdTime>
+<ownerDesignName>pertemuan10</ownerDesignName>
+<engineerTo>
+<item key="F757EB55-244B-4F31-A1B3-9E850652867D" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>12</dataTypeSize>
+<ownDataTypeParameters>12,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="NAMA" id="CBB3C13A-E974-4B03-7E22-4F97964320E6">
+<createdBy>user</createdBy>
+<createdTime>2026-04-14 04:04:20 UTC</createdTime>
+<ownerDesignName>pertemuan10</ownerDesignName>
+<engineerTo>
+<item key="F757EB55-244B-4F31-A1B3-9E850652867D" value="true"/>
+</engineerTo>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="1ED8E291-2AF5-78A9-799A-1FB9AA95BE2B" name="AUTHOR PK">
+<createdBy>user</createdBy>
+<createdTime>2026-04-14 04:04:14 UTC</createdTime>
+<ownerDesignName>pertemuan10</ownerDesignName>
+<engineerTo>
+<item key="F757EB55-244B-4F31-A1B3-9E850652867D" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>56D7BF74-3AB2-4B0F-0620-CD61546EF0B5</attributeRef>
+<attributeRef>CBB3C13A-E974-4B03-7E22-4F97964320E6</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

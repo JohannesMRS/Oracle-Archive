@@ -1,0 +1,9 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<UserOraclev10g class="oracle.dbtools.crest.model.design.storage.oracle.v10g.UserOraclev10g" name="C##MDCS" directorySegmentName="seg_0" id="A0691159-1335-0AD2-CA6F-D4BD84BD8F01">
+<sourceConnName>Manajemen_Database_CS</sourceConnName>
+<sourceObjName>C##MDCS</sourceObjName>
+<createdBy>user</createdBy>
+<createdTime>2026-05-12 00:43:51 UTC</createdTime>
+<ownerDesignName>UAS</ownerDesignName>
+<schemaObject>FA36ADB6-B9CB-19ED-7FB0-FF3E4A267B2C</schemaObject>
+</UserOraclev10g>

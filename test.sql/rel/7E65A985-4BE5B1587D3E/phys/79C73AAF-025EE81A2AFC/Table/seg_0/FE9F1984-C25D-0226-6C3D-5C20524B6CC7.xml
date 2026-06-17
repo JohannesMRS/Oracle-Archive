@@ -1,0 +1,35 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TableProxyOraclev12c class="oracle.dbtools.crest.model.design.storage.oracle.v12c.TableProxyOraclev12c" name="ORDERUSER" directorySegmentName="seg_0" id="FE9F1984-C25D-0226-6C3D-5C20524B6CC7">
+<createdBy>user</createdBy>
+<createdTime>2026-02-23 23:31:10 UTC</createdTime>
+<ownerDesignName>test.sql</ownerDesignName>
+<schemaObject>14B4AA03-5948-731E-7D2F-F11CDA8014D8</schemaObject>
+<logging>YES</logging>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<segment>ECB2162B-BC80-DB68-158E-1E0A5C1BE767</segment>
+<tableSpace>88538CBC-3650-9919-1363-06A01DEAF147</tableSpace>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+<inMemory>NO</inMemory>
+<foreignKeys>
+<ForeignKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.FKProxyOraclev10g" name="FK_PRODUKSI" id="F5FEDBC8-FF94-1127-6229-2409FE623F24">
+<createdBy>user</createdBy>
+<createdTime>2026-02-23 23:31:14 UTC</createdTime>
+<ownerDesignName>test.sql</ownerDesignName>
+</ForeignKey>
+</foreignKeys>
+<primaryKeys>
+<PrimaryKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PKProxyOraclev10g" name="ORDERUSER_PK" id="5BDBD865-1C4E-8EA7-E389-9951DB71CCDF">
+<createdBy>user</createdBy>
+<createdTime>2026-02-23 23:31:13 UTC</createdTime>
+<ownerDesignName>test.sql</ownerDesignName>
+<schemaObject>14B4AA03-5948-731E-7D2F-F11CDA8014D8</schemaObject>
+<segment>CD746327-E972-A3ED-60A1-03781BD800D7</segment>
+<tableSpace>88538CBC-3650-9919-1363-06A01DEAF147</tableSpace>
+<indexSegment>CD746327-E972-A3ED-60A1-03781BD800D7</indexSegment>
+<indexSort>SORTED</indexSort>
+<usingIndex>BY INDEX NAME</usingIndex>
+</PrimaryKey>
+</primaryKeys>
+</TableProxyOraclev12c>

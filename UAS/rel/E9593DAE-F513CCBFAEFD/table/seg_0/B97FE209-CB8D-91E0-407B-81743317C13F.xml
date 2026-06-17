@@ -1,0 +1,63 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="B97FE209-CB8D-91E0-407B-81743317C13F" schemaObject="FA36ADB6-B9CB-19ED-7FB0-FF3E4A267B2C" name="KATEGORI">
+<sourceConnName>Manajemen_Database_CS</sourceConnName>
+<sourceObjSchema>C##MDCS</sourceObjSchema>
+<sourceObjName>KATEGORI</sourceObjName>
+<createdBy>user</createdBy>
+<createdTime>2026-05-12 00:43:54 UTC</createdTime>
+<ownerDesignName>UAS</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="ID_KATEGORI" id="8CD77C08-E187-5B03-6353-C5C48ADE4AA9">
+<sourceConnName>Manajemen_Database_CS</sourceConnName>
+<sourceObjSchema>KATEGORI</sourceObjSchema>
+<sourceObjName>ID_KATEGORI</sourceObjName>
+<createdBy>user</createdBy>
+<createdTime>2026-05-12 00:43:55 UTC</createdTime>
+<ownerDesignName>UAS</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementColumn>true</autoIncrementColumn>
+<identityColumn>true</identityColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<autoIncrementDisableCache>false</autoIncrementDisableCache>
+<autoIncrementCache>20</autoIncrementCache>
+<autoIncrementOrder>false</autoIncrementOrder>
+</Column>
+<Column name="NAMA_KATEGORI" id="385993D6-8703-0348-F403-C435DC6FE65E">
+<sourceConnName>Manajemen_Database_CS</sourceConnName>
+<sourceObjSchema>KATEGORI</sourceObjSchema>
+<sourceObjName>NAMA_KATEGORI</sourceObjName>
+<createdBy>user</createdBy>
+<createdTime>2026-05-12 00:43:55 UTC</createdTime>
+<ownerDesignName>UAS</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20 BYTE</dataTypeSize>
+<ownDataTypeParameters>20 BYTE,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="69F374D0-0D12-2992-C6AF-5D0A1E7AE89F" schemaObject="FA36ADB6-B9CB-19ED-7FB0-FF3E4A267B2C" name="KATEGORI_PK">
+<sourceConnName>Manajemen_Database_CS</sourceConnName>
+<sourceObjSchema>C##MDCS</sourceObjSchema>
+<sourceObjName>SYS_C0013208</sourceObjName>
+<createdBy>user</createdBy>
+<createdTime>2026-05-12 00:43:56 UTC</createdTime>
+<ownerDesignName>UAS</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="8CD77C08-E187-5B03-6353-C5C48ADE4AA9"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

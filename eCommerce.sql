@@ -1,0 +1,1 @@
+SELECT SUM(total_harga) AS total_harga_keseluruhan FROM pesanan WHERE status_pembayaran = 'Dibayar'

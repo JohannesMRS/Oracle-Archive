@@ -1,0 +1,21 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="Relasi Buku Publisher" directorySegmentName="seg_0" id="43FACA3A-9224-09A0-EF3F-D6231DBCEEBF">
+<createdBy>user</createdBy>
+<createdTime>2026-04-14 04:12:49 UTC</createdTime>
+<ownerDesignName>pertemuan10</ownerDesignName>
+<engineerTo>
+<item key="F757EB55-244B-4F31-A1B3-9E850652867D" value="true"/>
+</engineerTo>
+<sourcePk>B1689CD4-708F-D38B-0BD8-8BA1AE16ED8F</sourcePk>
+<identifying>false</identifying>
+<nameOnSource>Publish</nameOnSource>
+<nameOnTarget>Published by</nameOnTarget>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>73782A03-0E2E-D0A0-3210-C3059D44F965</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>1FC65C27-00CF-C02C-1653-B288C3B7E000</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

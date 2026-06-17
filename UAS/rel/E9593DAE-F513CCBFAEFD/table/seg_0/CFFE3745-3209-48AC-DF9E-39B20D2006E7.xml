@@ -1,0 +1,89 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="CFFE3745-3209-48AC-DF9E-39B20D2006E7" schemaObject="FA36ADB6-B9CB-19ED-7FB0-FF3E4A267B2C" name="PEGAWAI">
+<sourceConnName>Manajemen_Database_CS</sourceConnName>
+<sourceObjSchema>C##MDCS</sourceObjSchema>
+<sourceObjName>PEGAWAI</sourceObjName>
+<createdBy>user</createdBy>
+<createdTime>2026-05-12 00:43:54 UTC</createdTime>
+<ownerDesignName>UAS</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="ID_PEGAWAI" id="23B80901-97A3-E659-826F-EC40D2A4975E">
+<sourceConnName>Manajemen_Database_CS</sourceConnName>
+<sourceObjSchema>PEGAWAI</sourceObjSchema>
+<sourceObjName>ID_PEGAWAI</sourceObjName>
+<createdBy>user</createdBy>
+<createdTime>2026-05-12 00:43:55 UTC</createdTime>
+<ownerDesignName>UAS</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>12 BYTE</dataTypeSize>
+<ownDataTypeParameters>12 BYTE,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="USERNAME" id="46FC9A4A-797C-197C-BFD9-169E3BF16D8D">
+<sourceConnName>Manajemen_Database_CS</sourceConnName>
+<sourceObjSchema>PEGAWAI</sourceObjSchema>
+<sourceObjName>USERNAME</sourceObjName>
+<createdBy>user</createdBy>
+<createdTime>2026-05-12 00:43:55 UTC</createdTime>
+<ownerDesignName>UAS</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50 BYTE</dataTypeSize>
+<ownDataTypeParameters>50 BYTE,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="PASSWORD" id="74920119-555E-AB47-7345-0833FEAE470C">
+<sourceConnName>Manajemen_Database_CS</sourceConnName>
+<sourceObjSchema>PEGAWAI</sourceObjSchema>
+<sourceObjName>PASSWORD</sourceObjName>
+<createdBy>user</createdBy>
+<createdTime>2026-05-12 00:43:55 UTC</createdTime>
+<ownerDesignName>UAS</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>255 BYTE</dataTypeSize>
+<ownDataTypeParameters>255 BYTE,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="ROLE" id="2EB014ED-BEC3-376F-2E16-D0A24CBFB86A">
+<sourceConnName>Manajemen_Database_CS</sourceConnName>
+<sourceObjSchema>PEGAWAI</sourceObjSchema>
+<sourceObjName>ROLE</sourceObjName>
+<createdBy>user</createdBy>
+<createdTime>2026-05-12 00:43:55 UTC</createdTime>
+<ownerDesignName>UAS</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10 BYTE</dataTypeSize>
+<ownDataTypeParameters>10 BYTE,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="19CA97A0-70D5-9139-1C97-D45BA7566DC6" schemaObject="FA36ADB6-B9CB-19ED-7FB0-FF3E4A267B2C" name="PEGAWAI_PK">
+<sourceConnName>Manajemen_Database_CS</sourceConnName>
+<sourceObjSchema>C##MDCS</sourceObjSchema>
+<sourceObjName>SYS_C0013212</sourceObjName>
+<createdBy>user</createdBy>
+<createdTime>2026-05-12 00:43:56 UTC</createdTime>
+<ownerDesignName>UAS</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="23B80901-97A3-E659-826F-EC40D2A4975E"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

@@ -1,0 +1,22 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TriggerOraclev10g class="oracle.dbtools.crest.model.design.storage.oracle.v10g.TriggerOraclev10g" name="TRG_MEJA_OTOMATIS" directorySegmentName="seg_0" id="458A2DB0-09AF-492E-6BB1-04D7B931CA52">
+<sourceConnName>Manajemen_Database_CS</sourceConnName>
+<sourceObjSchema>C##MDCS</sourceObjSchema>
+<sourceObjName>TRG_MEJA_OTOMATIS</sourceObjName>
+<createdBy>user</createdBy>
+<createdTime>2026-05-12 00:44:00 UTC</createdTime>
+<ownerDesignName>UAS</ownerDesignName>
+<actions>UPDATE</actions>
+<body><![CDATA[BEGIN
+    -- Jika pesanan diubah menjadi 'COMPLETED' (Selesai Antar)
+    IF :NEW.STATUS_PESANAN = 'COMPLETED' THEN
+        -- Maka otomatis ubah meja tersebut menjadi 'KOSONG'
+        UPDATE MEJA 
+        SET STATUS_MEJA = 'KOSONG'
+        WHERE NOMOR_MEJA = :NEW.NOMOR_MEJA;
+    END IF;
+END;]]></body>
+<triggerTime>AFTER</triggerTime>
+<owner>A0691159-1335-0AD2-CA6F-D4BD84BD8F01</owner>
+<table>5671CEE9-5EAD-E9E5-C0C8-2BAAA8B39731</table>
+</TriggerOraclev10g>

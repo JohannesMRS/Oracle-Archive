@@ -1,0 +1,72 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TableProxyOraclev20c class="oracle.dbtools.crest.model.design.storage.oracle.v20c.TableProxyOraclev20c" name="MENU" directorySegmentName="seg_0" id="8DD0F2DF-8A48-6D14-8AB8-2652179E6D9A">
+<createdBy>user</createdBy>
+<createdTime>2026-05-12 00:43:54 UTC</createdTime>
+<ownerDesignName>UAS</ownerDesignName>
+<schemaObject>FA36ADB6-B9CB-19ED-7FB0-FF3E4A267B2C</schemaObject>
+<logging>YES</logging>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<segment>AF8C7E8D-01A2-73A0-C9F7-99654252BE48</segment>
+<tableSpace>CCBC99D3-6D6C-402F-3533-9A4C7232C404</tableSpace>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+<inMemory>NO</inMemory>
+<columnProxies itemClass="oracle.dbtools.crest.model.design.storage.oracle.v12c.ColumnProxyOraclev12c">
+<ColumnProxy name="HARGA" id="0327BA39-D014-E20F-C0FA-03EE1FDDC54F">
+<createdBy>user</createdBy>
+<createdTime>2026-05-12 00:43:55 UTC</createdTime>
+<ownerDesignName>UAS</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="NAMA_MENU" id="063EC074-0566-B70C-2489-A46D7601AEF7">
+<createdBy>user</createdBy>
+<createdTime>2026-05-12 00:43:55 UTC</createdTime>
+<ownerDesignName>UAS</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="ID_MENU" id="4FBB90EF-B2E9-2C46-934D-B46340B72737">
+<createdBy>user</createdBy>
+<createdTime>2026-05-12 00:43:55 UTC</createdTime>
+<ownerDesignName>UAS</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="ID_KATEGORI" id="8B5E3914-F8A7-039C-AA6F-775D21C298C1">
+<createdBy>user</createdBy>
+<createdTime>2026-05-12 00:43:55 UTC</createdTime>
+<ownerDesignName>UAS</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="STOK_STATUS" id="9B567FE0-0813-063F-DC2A-8689D7198A45">
+<createdBy>user</createdBy>
+<createdTime>2026-05-12 00:43:55 UTC</createdTime>
+<ownerDesignName>UAS</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="DESKRIPSI" id="A947D4C0-6C14-5233-95C9-125C6ACAC019">
+<createdBy>user</createdBy>
+<createdTime>2026-05-12 00:43:55 UTC</createdTime>
+<ownerDesignName>UAS</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="GAMBAR" id="EDEF39F4-1B9D-70D3-DCA3-A5E34BEC41DA">
+<createdBy>user</createdBy>
+<createdTime>2026-05-12 00:43:55 UTC</createdTime>
+<ownerDesignName>UAS</ownerDesignName>
+</ColumnProxy>
+</columnProxies>
+<foreignKeys>
+<ForeignKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.FKProxyOraclev10g" name="FK_KATEGORI" id="F866994C-A90D-9414-F7BC-24AE5DEBEAC6">
+<createdBy>user</createdBy>
+<createdTime>2026-05-12 00:44:00 UTC</createdTime>
+<ownerDesignName>UAS</ownerDesignName>
+</ForeignKey>
+</foreignKeys>
+<primaryKeys>
+<PrimaryKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PKProxyOraclev10g" name="MENU_PK" id="047E1915-6DD1-7020-F7C7-5F5DA13A6051">
+<createdBy>user</createdBy>
+<createdTime>2026-05-12 00:43:57 UTC</createdTime>
+<ownerDesignName>UAS</ownerDesignName>
+<schemaObject>FA36ADB6-B9CB-19ED-7FB0-FF3E4A267B2C</schemaObject>
+<segment>AFC2C1A0-0583-3F7B-6A8B-F0B1AFB7ADCF</segment>
+<tableSpace>CCBC99D3-6D6C-402F-3533-9A4C7232C404</tableSpace>
+<indexSegment>AFC2C1A0-0583-3F7B-6A8B-F0B1AFB7ADCF</indexSegment>
+<indexSort>SORTED</indexSort>
+<usingIndex>BY INDEX NAME</usingIndex>
+</PrimaryKey>
+</primaryKeys>
+</TableProxyOraclev20c>

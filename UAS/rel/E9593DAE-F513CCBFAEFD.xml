@@ -1,0 +1,15 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<relationalModel class="oracle.dbtools.crest.model.design.relational.RelationalDesign" name="Relational_1" id="E9593DAE-BD4C-CA39-6C03-F513CCBFAEFD" mainViewID="6500F60D-2D89-4232-6060-9948C17F57BD">
+<createdBy>user</createdBy>
+<createdTime>2026-05-12 00:42:35 UTC</createdTime>
+<ownerDesignName>UAS</ownerDesignName>
+<shouldBeOpen>false</shouldBeOpen>
+<selectedRDBMSSite>01F6E6D1-21D0-CFBD-ABDD-3988D1813575</selectedRDBMSSite>
+<importConnectionStamps>
+<importConnectionStamp class="oracle.dbtools.crest.imports.DBConnectionStamp">
+<connName>Manajemen_Database_CS</connName>
+<connUser>C##MDCS</connUser>
+<connType>1</connType>
+</importConnectionStamp>
+</importConnectionStamps>
+</relationalModel>

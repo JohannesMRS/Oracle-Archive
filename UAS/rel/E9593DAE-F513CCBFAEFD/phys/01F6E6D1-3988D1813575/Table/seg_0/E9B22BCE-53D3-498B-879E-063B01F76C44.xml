@@ -1,0 +1,32 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TableProxyOraclev20c class="oracle.dbtools.crest.model.design.storage.oracle.v20c.TableProxyOraclev20c" name="MEJA" directorySegmentName="seg_0" id="E9B22BCE-53D3-498B-879E-063B01F76C44">
+<createdBy>user</createdBy>
+<createdTime>2026-05-12 00:43:54 UTC</createdTime>
+<ownerDesignName>UAS</ownerDesignName>
+<schemaObject>FA36ADB6-B9CB-19ED-7FB0-FF3E4A267B2C</schemaObject>
+<logging>YES</logging>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<segment>AF8C7E8D-01A2-73A0-C9F7-99654252BE48</segment>
+<tableSpace>CCBC99D3-6D6C-402F-3533-9A4C7232C404</tableSpace>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+<inMemory>NO</inMemory>
+<columnProxies itemClass="oracle.dbtools.crest.model.design.storage.oracle.v12c.ColumnProxyOraclev12c">
+<ColumnProxy name="NOMOR_MEJA" id="24271E42-2469-E39B-8A3D-CA019C7A140A">
+<createdBy>user</createdBy>
+<createdTime>2026-05-12 00:43:55 UTC</createdTime>
+<ownerDesignName>UAS</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="STATUS_MEJA" id="4728027E-43EB-0493-7A75-0B624905AAB8">
+<createdBy>user</createdBy>
+<createdTime>2026-05-12 00:43:55 UTC</createdTime>
+<ownerDesignName>UAS</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="KAPASITAS" id="BF51BF7B-C33D-058E-BA77-D6A317A3C70E">
+<createdBy>user</createdBy>
+<createdTime>2026-05-12 00:43:55 UTC</createdTime>
+<ownerDesignName>UAS</ownerDesignName>
+</ColumnProxy>
+</columnProxies>
+</TableProxyOraclev20c>

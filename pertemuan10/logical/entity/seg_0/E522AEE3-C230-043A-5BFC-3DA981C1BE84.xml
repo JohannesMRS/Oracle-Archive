@@ -1,0 +1,77 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="E522AEE3-C230-043A-5BFC-3DA981C1BE84" name="BOOK AUTHOR">
+<createdBy>user</createdBy>
+<createdTime>2026-04-14 05:21:17 UTC</createdTime>
+<ownerDesignName>pertemuan10</ownerDesignName>
+<engineerTo>
+<item key="F757EB55-244B-4F31-A1B3-9E850652867D" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="BOOK_ID" id="59AAB8AF-E07C-D695-F1E1-EE25F7580184">
+<createdBy>user</createdBy>
+<createdTime>2026-04-14 05:23:12 UTC</createdTime>
+<generatorID>024965A4-510E-9507-A4B2-2D8D155F1C0F</generatorID>
+<ownerDesignName>pertemuan10</ownerDesignName>
+<engineerTo>
+<item key="F757EB55-244B-4F31-A1B3-9E850652867D" value="true"/>
+</engineerTo>
+<referedAttribute>C6EC8803-FCCB-B7BB-D109-A278EC1EA02C</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>12</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="AUTHOR_ID" id="5C5E8C06-D162-353C-205C-7B20A1E2BF32">
+<createdBy>user</createdBy>
+<createdTime>2026-04-14 05:23:25 UTC</createdTime>
+<generatorID>B0B37E33-113A-B370-806D-07F128FE508B</generatorID>
+<ownerDesignName>pertemuan10</ownerDesignName>
+<engineerTo>
+<item key="F757EB55-244B-4F31-A1B3-9E850652867D" value="true"/>
+</engineerTo>
+<referedAttribute>56D7BF74-3AB2-4B0F-0620-CD61546EF0B5</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>12</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="NAMA" id="40DF4F83-585D-8871-863A-685F6A5B9F0F">
+<createdBy>user</createdBy>
+<createdTime>2026-04-14 05:23:25 UTC</createdTime>
+<generatorID>B0B37E33-113A-B370-806D-07F128FE508B</generatorID>
+<ownerDesignName>pertemuan10</ownerDesignName>
+<engineerTo>
+<item key="F757EB55-244B-4F31-A1B3-9E850652867D" value="true"/>
+</engineerTo>
+<referedAttribute>CBB3C13A-E974-4B03-7E22-4F97964320E6</referedAttribute>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="99CEEDF0-1DE2-9F2C-EFD7-B6F64B7F178C" name="BOOK AUTHOR PK">
+<createdBy>user</createdBy>
+<createdTime>2026-04-14 05:23:12 UTC</createdTime>
+<ownerDesignName>pertemuan10</ownerDesignName>
+<engineerTo>
+<item key="F757EB55-244B-4F31-A1B3-9E850652867D" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>59AAB8AF-E07C-D695-F1E1-EE25F7580184</attributeRef>
+<attributeRef>5C5E8C06-D162-353C-205C-7B20A1E2BF32</attributeRef>
+<attributeRef>40DF4F83-585D-8871-863A-685F6A5B9F0F</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

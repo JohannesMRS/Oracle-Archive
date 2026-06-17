@@ -1,0 +1,33 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="ABAF73B6-B17E-6BB3-3DC3-6D627BF87A81" schemaObject="14B4AA03-5948-731E-7D2F-F11CDA8014D8" name="ORDERUSERv1">
+<sourceConnName>products</sourceConnName>
+<sourceObjSchema>SYSTEM</sourceObjSchema>
+<sourceObjName>ORDERUSER</sourceObjName>
+<createdBy>user</createdBy>
+<createdTime>2026-02-23 23:31:15 UTC</createdTime>
+<ownerDesignName>test.sql</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="43DB1C0A-A8F3-49C9-03AA-4B91B8F48AF4" schemaObject="14B4AA03-5948-731E-7D2F-F11CDA8014D8" name="ORDERUSERv1_PK">
+<sourceConnName>products</sourceConnName>
+<sourceObjSchema>SYSTEM</sourceObjSchema>
+<sourceObjName>SYS_C008575</sourceObjName>
+<createdBy>user</createdBy>
+<createdTime>2026-02-23 23:31:15 UTC</createdTime>
+<ownerDesignName>test.sql</ownerDesignName>
+<pk>true</pk>
+<indexExpression>ID_ORDER</indexExpression>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+</ind_PK_UK>
+<ind_PK_UK id="1678C7E1-2242-90D8-D66C-7A0E62C9F635" name="FK_PRODUKSI">
+<createdBy>user</createdBy>
+<createdTime>2026-02-23 23:31:15 UTC</createdTime>
+<ownerDesignName>test.sql</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+</ind_PK_UK>
+</indexes>
+</Table>

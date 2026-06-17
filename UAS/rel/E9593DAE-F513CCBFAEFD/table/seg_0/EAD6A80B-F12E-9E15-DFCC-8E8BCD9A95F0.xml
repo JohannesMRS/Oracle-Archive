@@ -1,0 +1,145 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="EAD6A80B-F12E-9E15-DFCC-8E8BCD9A95F0" schemaObject="FA36ADB6-B9CB-19ED-7FB0-FF3E4A267B2C" name="DETAIL_PESANAN">
+<sourceConnName>Manajemen_Database_CS</sourceConnName>
+<sourceObjSchema>C##MDCS</sourceObjSchema>
+<sourceObjName>DETAIL_PESANAN</sourceObjName>
+<createdBy>user</createdBy>
+<createdTime>2026-05-12 00:43:53 UTC</createdTime>
+<ownerDesignName>UAS</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="ID_PESANAN" id="05960D7A-1F41-807A-3BA4-9488C46C9DAF">
+<sourceConnName>Manajemen_Database_CS</sourceConnName>
+<sourceObjSchema>DETAIL_PESANAN</sourceObjSchema>
+<sourceObjName>ID_PESANAN</sourceObjName>
+<createdBy>user</createdBy>
+<createdTime>2026-05-12 00:43:55 UTC</createdTime>
+<ownerDesignName>UAS</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="46BE8890-C5D7-1267-A4A6-6613148265E9" referredColumn="BD00C226-0BB9-A78A-B0BD-E55CE26305D3"/>
+</associations>
+</Column>
+<Column name="ID_MENU" id="8486E5EA-3039-EB63-9ECB-50DD79550321">
+<sourceConnName>Manajemen_Database_CS</sourceConnName>
+<sourceObjSchema>DETAIL_PESANAN</sourceObjSchema>
+<sourceObjName>ID_MENU</sourceObjName>
+<createdBy>user</createdBy>
+<createdTime>2026-05-12 00:43:55 UTC</createdTime>
+<ownerDesignName>UAS</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="DF61859D-4C5E-CA97-CDED-5ED6E39ED150" referredColumn="4FBB90EF-B2E9-2C46-934D-B46340B72737"/>
+</associations>
+</Column>
+<Column name="QTY" id="C52DDFC7-8B4B-AC3A-4048-60C653F921E9">
+<sourceConnName>Manajemen_Database_CS</sourceConnName>
+<sourceObjSchema>DETAIL_PESANAN</sourceObjSchema>
+<sourceObjName>QTY</sourceObjName>
+<createdBy>user</createdBy>
+<createdTime>2026-05-12 00:43:55 UTC</createdTime>
+<ownerDesignName>UAS</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="SUBTOTAL" id="F6BFA6E0-8AC2-D39F-D257-33764748D1DD">
+<sourceConnName>Manajemen_Database_CS</sourceConnName>
+<sourceObjSchema>DETAIL_PESANAN</sourceObjSchema>
+<sourceObjName>SUBTOTAL</sourceObjName>
+<createdBy>user</createdBy>
+<createdTime>2026-05-12 00:43:55 UTC</createdTime>
+<ownerDesignName>UAS</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="CATATAN" id="2E613072-A58B-48A8-C2B3-A41807624763">
+<sourceConnName>Manajemen_Database_CS</sourceConnName>
+<sourceObjSchema>DETAIL_PESANAN</sourceObjSchema>
+<sourceObjName>CATATAN</sourceObjName>
+<createdBy>user</createdBy>
+<createdTime>2026-05-12 00:43:55 UTC</createdTime>
+<ownerDesignName>UAS</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100 BYTE</dataTypeSize>
+<ownDataTypeParameters>100 BYTE,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="ID_DETAIL" id="5FC465DB-20F4-831B-8002-49EBC4966C05">
+<sourceConnName>Manajemen_Database_CS</sourceConnName>
+<sourceObjSchema>DETAIL_PESANAN</sourceObjSchema>
+<sourceObjName>ID_DETAIL</sourceObjName>
+<createdBy>user</createdBy>
+<createdTime>2026-05-12 00:43:55 UTC</createdTime>
+<ownerDesignName>UAS</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementColumn>true</autoIncrementColumn>
+<identityColumn>true</identityColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<autoIncrementDisableCache>false</autoIncrementDisableCache>
+<autoIncrementCache>20</autoIncrementCache>
+<autoIncrementOrder>false</autoIncrementOrder>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="C1B001E0-AD54-D507-7665-5625B6F105A4" schemaObject="FA36ADB6-B9CB-19ED-7FB0-FF3E4A267B2C" name="DETAIL_PESANAN_PK">
+<sourceConnName>Manajemen_Database_CS</sourceConnName>
+<sourceObjSchema>C##MDCS</sourceObjSchema>
+<sourceObjName>SYS_C0013225</sourceObjName>
+<createdBy>user</createdBy>
+<createdTime>2026-05-12 00:43:56 UTC</createdTime>
+<ownerDesignName>UAS</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="5FC465DB-20F4-831B-8002-49EBC4966C05"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="29C38F7B-2F57-26EE-E6AE-5DBA651AF43B" name="FK_MENU">
+<createdBy>user</createdBy>
+<createdTime>2026-05-12 00:44:00 UTC</createdTime>
+<ownerDesignName>UAS</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="8486E5EA-3039-EB63-9ECB-50DD79550321"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="4FD104B9-1F1C-27B1-3779-21E793A32921" name="FK_PESANAN">
+<createdBy>user</createdBy>
+<createdTime>2026-05-12 00:44:00 UTC</createdTime>
+<ownerDesignName>UAS</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="05960D7A-1F41-807A-3BA4-9488C46C9DAF"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

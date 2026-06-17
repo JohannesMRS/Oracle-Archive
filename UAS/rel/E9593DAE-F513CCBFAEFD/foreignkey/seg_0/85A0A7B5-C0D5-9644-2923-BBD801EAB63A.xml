@@ -1,0 +1,19 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="85A0A7B5-C0D5-9644-2923-BBD801EAB63A" containerWithKeyObject="8DD0F2DF-8A48-6D14-8AB8-2652179E6D9A" localFKIndex="F866994C-A90D-9414-F7BC-24AE5DEBEAC6" name="FK_KATEGORI">
+<sourceConnName>Manajemen_Database_CS</sourceConnName>
+<sourceObjSchema>C##MDCS</sourceObjSchema>
+<sourceObjName>FK_KATEGORI</sourceObjName>
+<createdBy>user</createdBy>
+<createdTime>2026-05-12 00:44:00 UTC</createdTime>
+<ownerDesignName>UAS</ownerDesignName>
+<referredTableLongName>C##MDCS.KATEGORI</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>B97FE209-CB8D-91E0-407B-81743317C13F</referredTableID>
+<keyObject>69F374D0-0D12-2992-C6AF-5D0A1E7AE89F</keyObject>
+<referredKeyID>69F374D0-0D12-2992-C6AF-5D0A1E7AE89F</referredKeyID>
+<mandatory>false</mandatory>
+<refColNames>ID_KATEGORI</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

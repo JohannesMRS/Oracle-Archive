@@ -1,0 +1,8 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<OSDM_Design class="oracle.dbtools.crest.model.design.Design" name="UAS" id="18EB1FC7-45EF-DEEA-970B-F5F473AA4DBB" version="3.5">
+<createdBy>user</createdBy>
+<createdTime>2026-05-12 00:42:32 UTC</createdTime>
+<ownerDesignName>UAS</ownerDesignName>
+<capitalNames>false</capitalNames>
+<designId>18EB1FC7-45EF-DEEA-970B-F5F473AA4DBB</designId>
+</OSDM_Design>

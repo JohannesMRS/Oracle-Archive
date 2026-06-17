@@ -1,0 +1,152 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="8DD0F2DF-8A48-6D14-8AB8-2652179E6D9A" schemaObject="FA36ADB6-B9CB-19ED-7FB0-FF3E4A267B2C" name="MENU">
+<sourceConnName>Manajemen_Database_CS</sourceConnName>
+<sourceObjSchema>C##MDCS</sourceObjSchema>
+<sourceObjName>MENU</sourceObjName>
+<createdBy>user</createdBy>
+<createdTime>2026-05-12 00:43:54 UTC</createdTime>
+<ownerDesignName>UAS</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="ID_MENU" id="4FBB90EF-B2E9-2C46-934D-B46340B72737">
+<sourceConnName>Manajemen_Database_CS</sourceConnName>
+<sourceObjSchema>MENU</sourceObjSchema>
+<sourceObjName>ID_MENU</sourceObjName>
+<createdBy>user</createdBy>
+<createdTime>2026-05-12 00:43:55 UTC</createdTime>
+<ownerDesignName>UAS</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="ID_KATEGORI" id="8B5E3914-F8A7-039C-AA6F-775D21C298C1">
+<sourceConnName>Manajemen_Database_CS</sourceConnName>
+<sourceObjSchema>MENU</sourceObjSchema>
+<sourceObjName>ID_KATEGORI</sourceObjName>
+<createdBy>user</createdBy>
+<createdTime>2026-05-12 00:43:55 UTC</createdTime>
+<ownerDesignName>UAS</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="85A0A7B5-C0D5-9644-2923-BBD801EAB63A" referredColumn="8CD77C08-E187-5B03-6353-C5C48ADE4AA9"/>
+</associations>
+</Column>
+<Column name="NAMA_MENU" id="063EC074-0566-B70C-2489-A46D7601AEF7">
+<sourceConnName>Manajemen_Database_CS</sourceConnName>
+<sourceObjSchema>MENU</sourceObjSchema>
+<sourceObjName>NAMA_MENU</sourceObjName>
+<createdBy>user</createdBy>
+<createdTime>2026-05-12 00:43:55 UTC</createdTime>
+<ownerDesignName>UAS</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>30 BYTE</dataTypeSize>
+<ownDataTypeParameters>30 BYTE,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="DESKRIPSI" id="A947D4C0-6C14-5233-95C9-125C6ACAC019">
+<sourceConnName>Manajemen_Database_CS</sourceConnName>
+<sourceObjSchema>MENU</sourceObjSchema>
+<sourceObjName>DESKRIPSI</sourceObjName>
+<createdBy>user</createdBy>
+<createdTime>2026-05-12 00:43:55 UTC</createdTime>
+<ownerDesignName>UAS</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100 BYTE</dataTypeSize>
+<ownDataTypeParameters>100 BYTE,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="HARGA" id="0327BA39-D014-E20F-C0FA-03EE1FDDC54F">
+<sourceConnName>Manajemen_Database_CS</sourceConnName>
+<sourceObjSchema>MENU</sourceObjSchema>
+<sourceObjName>HARGA</sourceObjName>
+<createdBy>user</createdBy>
+<createdTime>2026-05-12 00:43:55 UTC</createdTime>
+<ownerDesignName>UAS</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<ownDataTypeParameters>,10,2</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="STOK_STATUS" id="9B567FE0-0813-063F-DC2A-8689D7198A45">
+<sourceConnName>Manajemen_Database_CS</sourceConnName>
+<sourceObjSchema>MENU</sourceObjSchema>
+<sourceObjName>STOK_STATUS</sourceObjName>
+<createdBy>user</createdBy>
+<createdTime>2026-05-12 00:43:55 UTC</createdTime>
+<ownerDesignName>UAS</ownerDesignName>
+<constraintName>CEK_STATUS</constraintName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>1</dataTypePrecision>
+<dataTypeScale>0</dataTypeScale>
+<listOfValues>
+<valueDef value="0" description=""/>
+<valueDef value="1" description=""/>
+</listOfValues>
+<ownDataTypeParameters>,1,0</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="GAMBAR" id="EDEF39F4-1B9D-70D3-DCA3-A5E34BEC41DA">
+<sourceConnName>Manajemen_Database_CS</sourceConnName>
+<sourceObjSchema>MENU</sourceObjSchema>
+<sourceObjName>GAMBAR</sourceObjName>
+<createdBy>user</createdBy>
+<createdTime>2026-05-12 00:43:55 UTC</createdTime>
+<ownerDesignName>UAS</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20 BYTE</dataTypeSize>
+<ownDataTypeParameters>20 BYTE,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="047E1915-6DD1-7020-F7C7-5F5DA13A6051" schemaObject="FA36ADB6-B9CB-19ED-7FB0-FF3E4A267B2C" name="MENU_PK">
+<sourceConnName>Manajemen_Database_CS</sourceConnName>
+<sourceObjSchema>C##MDCS</sourceObjSchema>
+<sourceObjName>SYS_C0013210</sourceObjName>
+<createdBy>user</createdBy>
+<createdTime>2026-05-12 00:43:56 UTC</createdTime>
+<ownerDesignName>UAS</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="4FBB90EF-B2E9-2C46-934D-B46340B72737"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="F866994C-A90D-9414-F7BC-24AE5DEBEAC6" name="FK_KATEGORI">
+<createdBy>user</createdBy>
+<createdTime>2026-05-12 00:44:00 UTC</createdTime>
+<ownerDesignName>UAS</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="8B5E3914-F8A7-039C-AA6F-775D21C298C1"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

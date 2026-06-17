@@ -1,0 +1,20 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="FAKULTAS KE MEMBERSHIP" directorySegmentName="seg_0" id="32BD04C1-0476-498B-C742-D29F4B33EF4C">
+<createdBy>user</createdBy>
+<createdTime>2026-04-14 05:07:33 UTC</createdTime>
+<ownerDesignName>pertemuan10</ownerDesignName>
+<engineerTo>
+<item key="F757EB55-244B-4F31-A1B3-9E850652867D" value="true"/>
+</engineerTo>
+<sourcePk>A155F1EA-5FEB-D714-1B99-37567ED1390F</sourcePk>
+<arc>7A5D2E9A-41CF-9550-F4D2-88D91CA4774A</arc>
+<identifying>false</identifying>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>AA44CF9F-EBE9-0D2A-A10E-2FE9C6858C82</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>7F75063A-B1AD-4977-220D-D15320145E8D</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>
